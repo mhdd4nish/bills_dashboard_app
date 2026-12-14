@@ -3,7 +3,16 @@ import os
 import requests
 import streamlit as st
 
-BACKEND_URL = os.getenv("BACKEND_URL", "http://backend:8000").rstrip("/")
+def _get_backend_url() -> str:
+    try:
+        if "BACKEND_URL" in st.secrets:
+            return str(st.secrets["BACKEND_URL"]).rstrip("/")
+    except Exception:
+        pass
+    return os.getenv("BACKEND_URL", "http://backend:8000").rstrip("/")
+
+
+BACKEND_URL = _get_backend_url()
 
 st.set_page_config(page_title="Mini Nimbill", layout="wide")
 st.title("Mini Nimbill")
