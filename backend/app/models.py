@@ -105,7 +105,11 @@ class CostRecord(Base):
         Index("ix_cost_records_team_id", "team_id"),
     )
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)
+    id: Mapped[int] = mapped_column(
+        BigInteger().with_variant(Integer(), "sqlite"),
+        primary_key=True,
+        autoincrement=True,
+    )
     import_id: Mapped[int] = mapped_column(ForeignKey("imports.id"), nullable=False)
     provider: Mapped[str] = mapped_column(String(50), nullable=False)
     service_name: Mapped[str] = mapped_column(String(255), nullable=False)
