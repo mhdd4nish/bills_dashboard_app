@@ -1,0 +1,98 @@
+[
+  {
+    "provider": "aws",
+    "match_type": "account",
+    "match_value": "aws-prod-platform",
+    "team": "Platform"
+  },
+  {
+    "provider": "aws",
+    "match_type": "account",
+    "match_value": "aws-prod-backend",
+    "team": "Backend"
+  },
+  {
+    "provider": "aws",
+    "match_type": "resource",
+    "match_value": "i-sec-guardduty-01",
+    "team": "Security"
+  },
+  {
+    "provider": "aws",
+    "match_type": "tag",
+    "match_value": "workload=ml-training",
+    "team": "ML"
+  },
+  {
+    "provider": "azure",
+    "match_type": "account",
+    "match_value": "sub-platform-core",
+    "team": "Platform"
+  },
+  {
+    "provider": "azure",
+    "match_type": "account",
+    "match_value": "sub-backend-api",
+    "team": "Backend"
+  },
+  {
+    "provider": "azure",
+    "match_type": "resource",
+    "match_value": "az-sec-sentinel-01",
+    "team": "Security"
+  },
+  {
+    "provider": "azure",
+    "match_type": "tag",
+    "match_value": "domain=analytics",
+    "team": "Data"
+  },
+  {
+    "provider": "snowflake",
+    "match_type": "resource",
+    "match_value": "DATA_ETL_WH",
+    "team": "Data"
+  },
+  {
+    "provider": "snowflake",
+    "match_type": "resource",
+    "match_value": "ANALYTICS_WH",
+    "team": "Data"
+  },
+  {
+    "provider": "snowflake",
+    "match_type": "resource",
+    "match_value": "ML_FEATURE_WH",
+    "team": "ML"
+  },
+  {
+    "provider": "snowflake",
+    "match_type": "resource",
+    "match_value": "PLATFORM_OPS_WH",
+    "team": "Platform"
+  },
+  {
+    "provider": "snowflake",
+    "match_type": "resource",
+    "match_value": "SEC_AUDIT_WH",
+    "team": "Security"
+  },
+  {
+    "provider": "databricks",
+    "match_type": "account",
+    "match_value": "ws-ml-prod",
+    "team": "ML"
+  },
+  {
+    "provider": "databricks",
+    "match_type": "account",
+    "match_value": "ws-data-eng",
+    "team": "Data"
+  },
+  {
+    "provider": "databricks",
+    "match_type": "resource",
+    "match_value": "cluster-platform-jobs",
+    "team": "Platform"
+  }
+]
